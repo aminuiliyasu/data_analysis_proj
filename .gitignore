@@ -1,0 +1,5 @@
+# Virtual environment (local only)
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
